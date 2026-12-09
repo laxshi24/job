@@ -1,8 +1,27 @@
 {
- "generatedAt": "2026-12-09T01:16:30Z",
+ "generatedAt": "2026-12-09T16:26:40Z",
  "threshold": 6,
- "count": 10,
+ "count": 11,
  "jobs": [
+  {
+   "id": "tj-0001580058",
+   "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
+   "company": "KOMODO Development Pvt Ltd",
+   "location": "Colombo",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-08 00:00:00",
+   "score": 45,
+   "matched": [
+    "full stack",
+    "java",
+    "javascript",
+    "react"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580058&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
   {
    "id": "tj-0001576947",
    "title": "Full Stack Engineer - Java & React",
@@ -61,7 +80,7 @@
    "location": "Colombo 3",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-08 00:00:00",
+   "posted": "2026-12-09 00:00:00",
    "score": 15,
    "matched": [
     "full stack"
@@ -109,7 +128,7 @@
    "location": "Colombo 1",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-08 00:00:00",
+   "posted": "2026-12-09 00:00:00",
    "score": 12,
    "matched": [
     "associate"
@@ -125,7 +144,7 @@
    "location": "Colombo 5",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-08 00:00:00",
+   "posted": "2026-12-09 00:00:00",
    "score": 12,
    "matched": [
     "associate"
