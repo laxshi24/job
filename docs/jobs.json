@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:26:40Z",
+ "generatedAt": "2026-12-10T17:58:57Z",
  "threshold": 6,
  "count": 11,
  "jobs": [
@@ -38,6 +38,24 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001580943",
+   "title": "Full Stack Developer (Java & React)",
+   "company": "Fortunaglobal (Pvt) Limited",
+   "location": "Colombo 3",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-10 00:00:00",
+   "score": 36,
+   "matched": [
+    "full stack",
+    "java",
+    "react"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580943&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
@@ -80,7 +98,7 @@
    "location": "Colombo 3",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
-   "posted": "2026-12-09 00:00:00",
+   "posted": "2026-12-10 00:00:00",
    "score": 15,
    "matched": [
     "full stack"
@@ -90,42 +108,10 @@
    "source": "topjobs.lk"
   },
   {
-   "id": "tj-0001575279",
-   "title": "AI & Backend Engineer (Python)",
-   "company": "MintHRM",
-   "location": "Colombo 6",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-11-25 00:00:00",
-   "score": 12,
-   "matched": [
-    "python"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001575077",
-   "title": "QA Engineer",
-   "company": "ZeloraTech (Pvt) Ltd",
-   "location": "Colombo 6",
-   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
-   "jobType": "",
-   "posted": "2026-11-25 00:00:00",
-   "score": 12,
-   "matched": [
-    "qa engineer"
-   ],
-   "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ",
-   "source": "topjobs.lk"
-  },
-  {
-   "id": "tj-0001576421",
-   "title": "Software Engineer / Associate Software Engineer",
-   "company": "Afisol (Pvt) Ltd",
-   "location": "Colombo 1",
+   "id": "tj-0001580667",
+   "title": "Associate | Intern Business Analyst",
+   "company": "OXO Tech (Pvt) Ltd",
+   "location": "Colombo 8",
    "category": "IT-Software/DB/QA/Web/Graphics/GIS",
    "jobType": "",
    "posted": "2026-12-09 00:00:00",
@@ -134,7 +120,7 @@
     "associate"
    ],
    "blurb": "",
-   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580667&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
@@ -151,6 +137,22 @@
    ],
    "blurb": "",
    "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575555&ec=DEFZZZ",
+   "source": "topjobs.lk"
+  },
+  {
+   "id": "tj-0001576421",
+   "title": "Software Engineer / Associate Software Engineer",
+   "company": "Afisol (Pvt) Ltd",
+   "location": "Colombo 1",
+   "category": "IT-Software/DB/QA/Web/Graphics/GIS",
+   "jobType": "",
+   "posted": "2026-12-10 00:00:00",
+   "score": 12,
+   "matched": [
+    "associate"
+   ],
+   "blurb": "",
+   "url": "https://topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
    "source": "topjobs.lk"
   },
   {
